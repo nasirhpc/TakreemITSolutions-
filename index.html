@@ -517,6 +517,14 @@
             *,*::before,*::after{transition:none!important;animation:none!important}
             .js .reveal{opacity:1;transform:none}
         }
+
+        /* ---------- Offer banner ---------- */
+        .offer-banner{background:var(--green-gradient);border-bottom:10px solid var(--gold);padding:44px 0;text-align:center;color:#fff}
+        .offer-banner .ob-emoji{font-size:2.6rem;margin-bottom:10px}
+        .offer-banner h2{font-size:1.7rem;font-weight:800;line-height:1.35;margin-bottom:10px;color:#fff}
+        .offer-banner p{font-size:1.12rem;color:#eef4f1;max-width:640px;margin:0 auto 22px}
+        .offer-banner p .price{color:var(--gold);font-weight:800;font-size:1.3em;white-space:nowrap}
+        @media (max-width:700px){.offer-banner{padding:36px 0}.offer-banner h2{font-size:1.35rem}.offer-banner p{font-size:1rem}}
     </style>
 </head>
 <body>
@@ -568,6 +576,15 @@
             </div>
         </div>
     </header>
+
+    <section class="offer-banner">
+        <div class="container">
+            <div class="ob-emoji" aria-hidden="true">🎓</div>
+            <h2>শিক্ষক, শিক্ষার্থী ও গবেষকদের জন্য বিশেষ অফার</h2>
+            <p>ব্যক্তিগত পোর্টফোলিও ওয়েবসাইট — ডেভেলপমেন্ট <span class="price">মাত্র ৳১০০</span></p>
+            <a class="btn btn-gold" href="/portfolio">অফারের বিস্তারিত দেখুন →</a>
+        </div>
+    </section>
 
     <section id="mission">
         <div class="container mission-grid">
