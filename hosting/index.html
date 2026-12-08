@@ -161,6 +161,13 @@ a{text-decoration:none;color:var(--green)}
 .nav-links a{color:var(--green);transition:color .2s ease}
 .nav-links a:hover{color:#8a6d1f}
 @media (max-width:1150px){.nav-links a.hide-sm{display:none}}
+.nav-toggle{display:none;margin-left:auto;background:none;border:2px solid var(--green);border-radius:10px;width:44px;height:40px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex-shrink:0}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--green);border-radius:2px}
+.mobile-menu{display:none;background:#fff;border-top:1px solid var(--line);padding:8px 24px 14px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:11px 2px;font-weight:700;color:var(--green);border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:none}
+@media (max-width:768px){.nav-links{display:none}.nav-toggle{display:inline-flex}.brand-name{font-size:1.02rem}.brand img{width:42px;height:42px}.nav-inner{padding:10px 16px}}
 .breadcrumb{background:#fff;border-bottom:1px solid var(--line)}
 .breadcrumb nav{max-width:1080px;margin:0 auto;padding:12px 24px;font-size:.92rem;color:var(--muted)}
 .breadcrumb a{color:var(--green);font-weight:700}
@@ -262,6 +269,16 @@ footer .copy{color:#9ca3af;font-size:.8rem;font-style:italic}
                 <a href="https://www.takreemits.com/digital-marketing" class="hide-sm">ডিজিটাল মার্কেটিং</a>
                 <a href="https://www.takreemits.com/#contact">যোগাযোগ</a>
             </div>
+            <button class="nav-toggle" type="button" aria-label="মেনু খুলুন বা বন্ধ করুন" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="https://www.takreemits.com/">হোম</a>
+            <a href="https://www.takreemits.com/ems">EMS</a>
+            <a href="https://www.takreemits.com/custom-module">কাস্টম মডিউল</a>
+            <a href="https://www.takreemits.com/website">ওয়েবসাইট</a>
+            <a href="https://www.takreemits.com/it-support">আইটি সাপোর্ট</a>
+            <a href="https://www.takreemits.com/digital-marketing">ডিজিটাল মার্কেটিং</a>
+            <a href="https://www.takreemits.com/#contact">যোগাযোগ</a>
         </div>
     </nav>
 
@@ -419,5 +436,21 @@ footer .copy{color:#9ca3af;font-size:.8rem;font-style:italic}
         </div>
     </footer>
     <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle'),menu=document.getElementById('mobileMenu');
+  if(!btn||!menu)return;
+  btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  });
+})();
+</script>
 </body>
 </html>
