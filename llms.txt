@@ -1,6 +1,6 @@
 # Takreem IT Solutions
 
-> Takreem IT Solutions is a Bangladeshi IT services company for educational institutions. It provides EMS (Education Management System) software for schools, colleges and madrasas, custom software modules, website design, IT support, domain and hosting services, and digital marketing. Founder & CEO: Hozza Md. Nasir Uddin. Office: 151/8 Green Road, Panthapath (Dhanmondi Thana), Dhaka 1205, Bangladesh. Phone/WhatsApp: +8801740451891. Email: info@takreemits.com.
+> Takreem IT Solutions is a Bangladeshi IT services company for educational institutions. It provides EMS (Education Management System) software for schools, colleges and madrasas, custom software modules, website design, IT support, domain and hosting services, and digital marketing. Founder & CEO: Hozza Md. Nasir Uddin. Office: 151/8 Green Road, Panthapath (Dhanmondi), Dhaka 1205, Bangladesh. Phone/WhatsApp: +8801740451891. Email: info@takreemits.com.
 
 ## Services
 
@@ -22,4 +22,4 @@
 - [Home](https://www.takreemits.com/)
 - [Founder & CEO](https://www.takreemits.com/ceo): Hozza Md. Nasir Uddin
 - [Facebook](https://www.facebook.com/takreemits)
-- Contact: phone/WhatsApp +8801740451891, email info@takreemits.com, 151/8 Green Road, Panthapath (Dhanmondi Thana), Dhaka 1205, Bangladesh.
+- Contact: phone/WhatsApp +8801740451891, email info@takreemits.com, 151/8 Green Road, Panthapath (Dhanmondi), Dhaka 1205, Bangladesh.
