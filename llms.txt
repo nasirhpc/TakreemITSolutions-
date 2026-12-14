@@ -1,10 +1,10 @@
 # Takreem IT Solutions
 
-> Takreem IT Solutions is a Bangladeshi IT services company for educational institutions. It provides EMS (Education Management System) software for schools, colleges and madrasas, custom software modules, website design, IT support, domain and hosting services, and digital marketing. Founder & CEO: Hozza Md. Nasir Uddin. Office: 151/8 Green Road, Dhanmondi, Dhaka 1205, Bangladesh. Phone/WhatsApp: +8801740451891. Email: info@takreemits.com.
+> Takreem IT Solutions is a Bangladeshi IT services company for educational institutions. It provides EMS (Education Management System) software for schools, colleges and madrasas, custom software modules, website design, IT support, domain and hosting services, and digital marketing. Founder & CEO: Hozza Md. Nasir Uddin. Office: 151/8 Green Road, Panthapath (Dhanmondi Thana), Dhaka 1205, Bangladesh. Phone/WhatsApp: +8801740451891. Email: info@takreemits.com.
 
 ## Services
 
-- [EMS — Education Management System](https://www.takreemits.com/ems): Software for schools, colleges and madrasas covering admission, student and teacher records, attendance, fees and dues accounting, results, notices and reports. Pricing depends on institution size and features; a free demo is available at https://ems.takreemits.com/demo/
+- [EMS — Education Management System](https://www.takreemits.com/ems): Software for schools, colleges and madrasas covering admission, student and teacher records, attendance, fees and dues accounting, results, notices and reports. Pricing depends on institution size and features; a free demo is available at https://ems.takreemits.com/demo/ and the dedicated EMS site is https://ems.takreemits.com/
 - [Custom Module](https://www.takreemits.com/custom-module): Custom software modules built for an institution's specific workflow.
 - [Website Design](https://www.takreemits.com/website): Website design and development for institutions and businesses.
 - [IT Support](https://www.takreemits.com/it-support): IT support services for educational institutions.
@@ -22,4 +22,4 @@
 - [Home](https://www.takreemits.com/)
 - [Founder & CEO](https://www.takreemits.com/ceo): Hozza Md. Nasir Uddin
 - [Facebook](https://www.facebook.com/takreemits)
-- Contact: phone/WhatsApp +8801740451891, email info@takreemits.com, 151/8 Green Road, Dhanmondi, Dhaka 1205, Bangladesh.
+- Contact: phone/WhatsApp +8801740451891, email info@takreemits.com, 151/8 Green Road, Panthapath (Dhanmondi Thana), Dhaka 1205, Bangladesh.
