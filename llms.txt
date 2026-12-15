@@ -4,7 +4,7 @@
 
 ## Services
 
-- [EMS — Education Management System](https://www.takreemits.com/ems): Software for schools, colleges and madrasas covering admission, student and teacher records, attendance, fees and dues accounting, results, notices and reports. Pricing depends on institution size and features; a free demo is available at https://ems.takreemits.com/demo/ and the dedicated EMS site is https://ems.takreemits.com/
+- [EMS — Education Management System](https://www.takreemits.com/ems): Software for schools, colleges and madrasas covering admission, student and teacher records, attendance, fees and dues accounting, results, notices and reports. Pricing is per student per month: Basic ৳5 (minimum ৳1,999), Standard ৳10 (minimum ৳3,999), Premium ৳20 — effectively ৳15 on the annual plan (minimum ৳5,999). Annual plans include free setup, old-data migration and training; actual SMS cost is separate. The first 10 institutions get the annual Premium price fixed for 2 years. Others sell a product; we provide a service — Premium is tailored to each institution's own rules (https://blog.takreemits.com/school-software-product-vs-service/). A free demo is available at https://ems.takreemits.com/demo/ and the dedicated EMS site is https://ems.takreemits.com/
 - [Custom Module](https://www.takreemits.com/custom-module): Custom software modules built for an institution's specific workflow.
 - [Website Design](https://www.takreemits.com/website): Website design and development for institutions and businesses.
 - [IT Support](https://www.takreemits.com/it-support): IT support services for educational institutions.
