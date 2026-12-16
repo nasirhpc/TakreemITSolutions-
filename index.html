@@ -2,6 +2,14 @@
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T1700C1JXT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T1700C1JXT');
+    </script>
     <meta name="google-site-verification" content="ae1LQx2lJcVjnWXx8dz4CpJYaXLj40B2uXfiA_b4QE8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Takreem IT Solutions | আপনার ডিজিটাল পার্টনার</title>
@@ -32,6 +40,7 @@
     <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+    <link rel="preload" as="image" href="assets/favicon-192.png" fetchpriority="high">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -229,6 +238,9 @@
         .hero h1{font-size:2.55rem;font-weight:800;line-height:1.25;margin-bottom:16px}
         .hero h1 .gold{color:var(--gold)}
         .hero p{font-size:1.12rem;color:#eef4f1;max-width:720px;margin:0 auto 26px;font-weight:400}
+        .hero .hero-story{font-size:1.02rem;max-width:760px;margin-bottom:14px}
+        .hero .hero-demo{font-size:.98rem;margin:22px auto 0}
+        .hero .hero-demo a{color:var(--gold-light);font-weight:800;text-decoration:underline}
         .hero-ctas{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
         .btn{
             display:inline-block;padding:15px 38px;border-radius:999px;font-weight:800;font-size:1.05rem;
@@ -565,7 +577,7 @@
     <nav class="nav" aria-label="প্রধান নেভিগেশন">
         <div class="nav-inner">
             <a href="#home" class="brand" aria-label="Takreem IT Solutions — হোম">
-                <img src="assets/icon.png" alt="Takreem IT Solutions-এর আইকন লোগো" width="512" height="512">
+                <img src="assets/favicon-192.png" alt="Takreem IT Solutions-এর আইকন লোগো" width="192" height="192" fetchpriority="high" decoding="async">
                 <span class="brand-name">Takreem <span class="it">IT</span><small>Solutions</small></span>
             </a>
 
@@ -605,11 +617,13 @@
     <header id="home" class="hero">
         <div class="container">
             <h1>প্রযুক্তির আলোয় গড়ি <br><span class="gold">আগামীর পথ</span></h1>
-            <p>সততা এবং দক্ষতার সাথে আপনার প্রতিষ্ঠানের জন্য তৈরি করি আধুনিক ও টেকসই আইটি সলিউশন।</p>
+            <p>শিক্ষকের তৈরি সফটওয়্যার — হামদর্দ পাবলিক কলেজ, ঢাকার পদার্থবিজ্ঞান বিভাগের প্রভাষক <strong>হোজ্জা মো. নাসির উদ্দিন</strong> নিজের প্রতিষ্ঠানের প্রতিদিনের সমস্যা থেকে EMS গড়েছেন; সেই অভিজ্ঞতাই এখন আপনার প্রতিষ্ঠানের জন্য।</p>
+            <p class="hero-story">সততা এবং দক্ষতার সাথে আপনার প্রতিষ্ঠানের জন্য তৈরি করি আধুনিক ও টেকসই আইটি সলিউশন — EMS, ওয়েবসাইট, হোস্টিং ও আইটি সাপোর্ট।</p>
             <div class="hero-ctas">
                 <a href="#contact" class="btn btn-gold">ফ্রি কনসালটেশন</a>
                 <a href="#projects" class="btn btn-outline">আমাদের প্রজেক্ট</a>
             </div>
+            <p class="hero-demo"><strong>আগে ডেমো, পরে পেমেন্ট</strong> — <a href="https://ems.takreemits.com/demo">EMS লাইভ ডেমো</a> ও <a href="/ceo">নমুনা পোর্টফোলিও</a> নিজে দেখে, যাচাই করে সিদ্ধান্ত নিন।</p>
         </div>
     </header>
 
@@ -619,6 +633,7 @@
             <h2>শিক্ষক, শিক্ষার্থী, চাকরিপ্রার্থী, ফ্রিল্যান্সার, ব্যবসায়ীসহ সবার জন্য বিশেষ অফার</h2>
             <p>ব্যক্তিগত পোর্টফোলিও ওয়েবসাইট — ডেভেলপমেন্ট <span class="price">মাত্র ৳১০০</span></p>
             <a class="btn btn-gold" href="/portfolio">অফারের বিস্তারিত দেখুন →</a>
+            <a class="btn btn-outline" style="color:var(--green);border-color:var(--green)" href="/ceo">আগে নমুনা দেখুন →</a>
         </div>
     </section>
 
@@ -744,8 +759,8 @@
                 </article>
                 <article class="service-card reveal">
                     <div class="emoji" aria-hidden="true">🛠️</div>
-                    <h3>আইটি সাপোর্ট — সবসময় পাশে</h3>
-                    <p>কম্পিউটার, নেটওয়ার্ক আর সফটওয়্যারের সমস্যায় সবসময় পাশে থাকি।</p>
+                    <h3>আইটি সাপোর্ট — 24x7 support</h3>
+                    <p>কম্পিউটার, নেটওয়ার্ক আর সফটওয়্যারের সমস্যায় 24x7 support — ফোনে ও অনলাইনে পাশে থাকি।</p>
                     <ul>
                         <li>কম্পিউটার ও নেটওয়ার্ক সমস্যার সমাধান</li>
                         <li>সফটওয়্যার সেটআপ ও আপডেট</li>
@@ -775,7 +790,7 @@
                     <ul>
                         <li>নিরাপদ হোস্টিং ও VPS সার্ভার</li>
                         <li>নিয়মিত ব্যাকআপ — তথ্য হারানোর ভয় নেই</li>
-                        <li>দ্রুত লোড হয়, সবসময় চালু থাকে</li>
+                        <li>দ্রুত লোড হয় — 99% uptime</li>
                         <li>সার্ভার দেখভালের দায়িত্ব আমাদের</li>
                     </ul>
                     <a class="card-cta" href="#contact">হোস্টিং নিয়ে জানতে চান? →</a><br>
@@ -889,7 +904,7 @@
             </div>
 
             <div class="demo-cta reveal">
-                <p>নিজে দেখে যাচাই করুন — কোনো লগইন বা টাকা লাগে না, সম্পূর্ণ ফ্রি ডেমো।</p>
+                <p><strong>আগে ডেমো, পরে পেমেন্ট</strong> — নিজে দেখে যাচাই করুন, কোনো লগইন বা টাকা লাগে না, সম্পূর্ণ ফ্রি ডেমো।</p>
                 <div class="hero-ctas">
                     <a class="btn btn-gold" href="https://ems.takreemits.com/demo/" target="_blank" rel="noopener">লাইভ ডেমো দেখুন</a>
                     <a class="btn btn-green" href="https://ems.takreemits.com" target="_blank" rel="noopener">EMS ওয়েবসাইটে যান</a>
@@ -913,8 +928,8 @@
                 <p class="stat-label">অভিজ্ঞ টিম</p>
             </div>
             <div>
-                <p class="stat-num"><span class="counter" data-target="100">100</span><span class="suffix">%</span></p>
-                <p class="stat-label">সততা ও সেবা</p>
+                <p class="stat-num"><span class="counter" data-target="99">99</span><span class="suffix">%</span></p>
+                <p class="stat-label">আপটাইম (uptime)</p>
             </div>
         </div>
     </section>
@@ -961,7 +976,8 @@
                     <div class="emoji" aria-hidden="true">💎</div>
                     <h3>প্রিমিয়াম ওয়েবসাইট</h3>
                     <p>শিক্ষা প্রতিষ্ঠান ও ব্যবসার জন্য আধুনিক, দ্রুতগতির ও মোবাইল-ফ্রেন্ডলি ওয়েবসাইট — পোর্টফোলিও থেকে কর্পোরেট সাইট পর্যন্ত।</p>
-                    <a class="card-cta" href="#services">সেবার বিস্তারিত দেখুন →</a>
+                    <a class="card-cta" href="#services">সেবার বিস্তারিত দেখুন →</a><br>
+                    <a class="card-cta" href="/ceo">নমুনা পোর্টফোলিও দেখুন →</a>
                 </article>
                 <article class="project-card reveal">
                     <div class="emoji" aria-hidden="true">🌐</div>
@@ -1001,8 +1017,8 @@
                 </article>
                 <article class="service-card reveal">
                     <div class="emoji" aria-hidden="true">🤝</div>
-                    <h3>সবসময় পাশে থাকি</h3>
-                    <p>সফটওয়্যার দিলেই দায়িত্ব শেষ নয়।</p>
+                    <h3>24x7 support</h3>
+                    <p>সফটওয়্যার দিলেই দায়িত্ব শেষ নয় — সমস্যায় 24x7 support পাবেন।</p>
                 </article>
             </div>
         </div>
@@ -1216,6 +1232,8 @@
                     <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-9 14H7v-2h3v2zm0-4H7v-2h3v2zm0-4H7V7h3v2zm7 8h-5v-2h5v2zm0-4h-5v-2h5v2zm0-4h-5V7h5v2z"/></svg>
                     <span>আমাদের ব্লগ</span>
                 </a>
+                <a href="https://www.takreemits.com/privacy"><span>গোপনীয়তা নীতি</span></a>
+                <a href="https://www.takreemits.com/terms"><span>শর্তাবলী</span></a>
             </div>
 
             <p class="copy">© <span id="year">2026</span> Takreem IT. গড়া হয়েছে সততা ও শিক্ষার অনুপ্রেরণায়।</p>
