@@ -1388,7 +1388,7 @@
                     body: new FormData(contactForm),
                     headers: { 'Accept': 'application/json' }
                 }).then(function (response) {
-                    if (!response.ok) { throw new Error('formspree'); }
+                    if (!response.ok) { throw new Error('contact-form'); }
                     contactForm.innerHTML =
                         '<div class="form-success">' +
                         '<div class="check" aria-hidden="true">✅</div>' +
