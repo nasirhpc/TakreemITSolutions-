@@ -280,7 +280,8 @@
             position:relative;background:#fff;padding:12px;border-radius:28px;
             box-shadow:0 24px 48px rgba(4,47,36,.14);border:1px solid var(--line);text-align:center;
         }
-        .founder-card img{width:100%;height:auto;border-radius:20px;display:block}
+        .founder-card img{width:100%;height:auto;border-radius:20px;display:block;filter:grayscale(1);transition:filter .5s ease;cursor:pointer}
+        .founder-card:hover img,.founder-card:active img,.founder-card.color img{filter:grayscale(0)}
                 .founder-card h3{font-size:1.25rem;font-weight:800;color:var(--green);margin-top:18px}
         .founder-card .role{color:#8a6d1f;font-weight:700;font-size:.9rem;padding-bottom:14px}
         .founder-text{flex:1}
@@ -666,7 +667,7 @@
         <div class="container founder-grid">
             <div class="founder-photo reveal">
                 <div class="founder-frame">
-                    <div class="founder-card">
+                    <div class="founder-card" onclick="this.classList.toggle('color')" title="রঙিন দেখতে ক্লিক করুন">
                         <img src="assets/founder.jpg" alt="হোজ্জা মো. নাসির উদ্দিন — Takreem IT Solutions-এর প্রতিষ্ঠাতা ও সিইও" width="374" height="600" loading="lazy">
                         <h3>হোজ্জা মো. নাসির উদ্দিন</h3>
                         <p class="role">Hozza Md. Nasir Uddin<br>Founder &amp; CEO, Takreem IT Solutions</p>
