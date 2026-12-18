@@ -1,0 +1,16 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "takreemits.com"
+        }
+      ],
+      "destination": "https://www.takreemits.com/:path*",
+      "permanent": true
+    }
+  ]
+}
