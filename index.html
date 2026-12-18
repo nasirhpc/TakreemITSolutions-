@@ -260,50 +260,108 @@
         .btn-green:hover{transform:translateY(-2px)}
 
         /* ---------- Mission / Vision ---------- */
-        #mission{background:linear-gradient(180deg,#f4faf6 0%,#fff 100%)}
-        .mission-head{text-align:center;max-width:720px;margin:0 auto 46px}
+        #mission{position:relative;overflow:hidden;
+            background:
+                radial-gradient(560px 320px at 12% 0%,rgba(212,175,55,.14),transparent 65%),
+                radial-gradient(640px 360px at 88% 8%,rgba(10,107,81,.12),transparent 65%),
+                linear-gradient(180deg,#f2f9f4 0%,#fff 100%)}
+        .mission-head{text-align:center;max-width:720px;margin:0 auto 52px}
         .mission-head .eyebrow{justify-content:center}
-        .mission-head h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;color:var(--green-dark);line-height:1.4;margin:10px 0 12px}
-        .mission-head h2 .gold-dark{color:#a8842a}
-        .mission-head p{color:var(--muted);font-size:1.05rem}
-        .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
-        .mission-card{position:relative;overflow:hidden;border-radius:32px;padding:46px 42px;
-            transition:transform .35s ease,box-shadow .35s ease}
-        .mission-card:hover{transform:translateY(-8px)}
-        .mission-card::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;
-            top:-130px;right:-90px;pointer-events:none}
-        .mission-card::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;
-            bottom:-90px;left:-60px;pointer-events:none}
-        .mission-card.mission{background:var(--green-gradient);color:#fff;box-shadow:0 30px 60px rgba(4,47,36,.28)}
-        .mission-card.mission::before{background:rgba(212,175,55,.20)}
-        .mission-card.mission::after{background:rgba(255,255,255,.07)}
-        .mission-card.vision{background:#fff;border:1px solid #efe3c2;box-shadow:var(--shadow)}
-        .mission-card.vision::before{background:rgba(212,175,55,.14)}
-        .mission-card.vision::after{background:rgba(6,78,59,.06)}
-        .mission-card.vision:hover{box-shadow:0 30px 60px rgba(4,47,36,.16)}
-        .mission-icon{position:relative;z-index:1;width:68px;height:68px;border-radius:20px;
-            display:flex;align-items:center;justify-content:center;margin-bottom:26px}
-        .mission-icon svg{width:34px;height:34px}
-        .mission-icon.green{background:rgba(212,175,55,.18);border:1px solid rgba(212,175,55,.55);color:var(--gold-light)}
-        .mission-icon.gold{background:var(--gold-gradient);color:var(--green-dark);box-shadow:0 14px 28px rgba(212,175,55,.4)}
-        .mission-tag{position:relative;z-index:1;display:inline-block;font-size:.82rem;font-weight:700;
-            letter-spacing:.14em;text-transform:uppercase;padding:5px 16px;border-radius:999px;margin-bottom:16px}
-        .mission .mission-tag{background:rgba(255,255,255,.12);color:var(--gold-light);border:1px solid rgba(241,211,110,.5)}
-        .vision .mission-tag{background:#fdf6e0;color:#a8842a;border:1px solid #efe3c2}
-        .mission-card h3{position:relative;z-index:1;font-size:1.85rem;font-weight:800;line-height:1.45;margin-bottom:16px}
+        .mission-head h2{font-size:clamp(2rem,4.4vw,2.8rem);font-weight:800;color:var(--green-dark);line-height:1.4;margin:10px 0 12px}
+        .mission-head h2 .gold-dark{background:linear-gradient(120deg,#a8842a,#d4af37 55%,#a8842a);
+            -webkit-background-clip:text;background-clip:text;color:transparent}
+        .mission-head p{color:var(--muted);font-size:1.08rem;line-height:1.85}
+        .mission-ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px}
+        .mission-ornament::before,.mission-ornament::after{content:"";height:2px;width:74px;border-radius:2px}
+        .mission-ornament::before{background:linear-gradient(90deg,transparent,var(--gold))}
+        .mission-ornament::after{background:linear-gradient(90deg,var(--gold),transparent)}
+        .mission-ornament span{width:11px;height:11px;background:var(--gold-gradient);transform:rotate(45deg);
+            border-radius:2.5px;box-shadow:0 4px 12px rgba(212,175,55,.55)}
+        .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:stretch}
+        .mission-card{position:relative;overflow:hidden;border-radius:36px;padding:50px 44px 46px;
+            display:flex;flex-direction:column;
+            transition:transform .45s cubic-bezier(.22,.9,.32,1),box-shadow .45s ease}
+        .mission-card:hover{transform:translateY(-10px)}
+        .mission-card::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+            top:-150px;right:-100px;pointer-events:none;transition:transform .6s ease}
+        .mission-card::after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;
+            bottom:-100px;left:-70px;pointer-events:none;transition:transform .6s ease}
+        .mission-card:hover::before{transform:scale(1.18)}
+        .mission-card:hover::after{transform:scale(1.25)}
+        .mission-card.mission{color:#fff;border:1px solid rgba(241,211,110,.35);
+            background:
+                radial-gradient(420px 260px at 88% -6%,rgba(241,211,110,.34),transparent 62%),
+                radial-gradient(360px 300px at -8% 108%,rgba(255,255,255,.10),transparent 60%),
+                linear-gradient(150deg,#021f16 0%,#064E3B 46%,#0A6B51 100%);
+            box-shadow:0 34px 66px rgba(4,47,36,.34),inset 0 1px 0 rgba(255,255,255,.16)}
+        .mission-card.mission::before{background:radial-gradient(circle,rgba(212,175,55,.30),transparent 68%)}
+        .mission-card.mission::after{background:radial-gradient(circle,rgba(255,255,255,.13),transparent 68%)}
+        .mission-card.mission:hover{box-shadow:0 44px 84px rgba(4,47,36,.42),0 0 0 1px rgba(241,211,110,.35),inset 0 1px 0 rgba(255,255,255,.2)}
+        .mission-card.vision{border:1px solid #ecdcb2;
+            background:
+                radial-gradient(420px 260px at 88% -6%,rgba(212,175,55,.20),transparent 62%),
+                radial-gradient(360px 300px at -8% 108%,rgba(10,107,81,.09),transparent 60%),
+                linear-gradient(155deg,#fffdf6 0%,#fff 52%,#fdf6e0 100%);
+            box-shadow:0 28px 56px rgba(120,92,20,.14),inset 0 1px 0 #fff}
+        .mission-card.vision::before{background:radial-gradient(circle,rgba(212,175,55,.24),transparent 68%)}
+        .mission-card.vision::after{background:radial-gradient(circle,rgba(6,78,59,.10),transparent 68%)}
+        .mission-card.vision:hover{box-shadow:0 40px 78px rgba(120,92,20,.20),0 0 0 1px rgba(212,175,55,.45)}
+        .mission-shine{position:absolute;top:0;left:-90%;width:55%;height:100%;pointer-events:none;z-index:2;
+            background:linear-gradient(105deg,transparent,rgba(255,255,255,.20),transparent);
+            transform:skewX(-18deg);transition:left .85s ease}
+        .mission-card:hover .mission-shine{left:135%}
+        .mission-ghost{position:absolute;right:14px;bottom:-34px;z-index:0;pointer-events:none;
+            font-size:9.5rem;font-weight:800;line-height:1;opacity:.10;user-select:none}
+        .mission .mission-ghost{color:#F1D36E}
+        .vision .mission-ghost{color:#0A6B51;opacity:.08}
+        .mission-icon{position:relative;z-index:1;width:76px;height:76px;border-radius:24px;
+            display:flex;align-items:center;justify-content:center;margin-bottom:28px;
+            transition:transform .45s cubic-bezier(.22,.9,.32,1)}
+        .mission-icon::after{content:"";position:absolute;inset:-9px;border-radius:30px;pointer-events:none;
+            transition:transform .45s ease,opacity .45s ease}
+        .mission-card:hover .mission-icon{transform:translateY(-4px) rotate(-4deg) scale(1.05)}
+        .mission-card:hover .mission-icon::after{transform:scale(1.07);opacity:1}
+        .mission-icon svg{width:38px;height:38px}
+        .mission-icon.green{background:linear-gradient(150deg,rgba(241,211,110,.30),rgba(212,175,55,.12));
+            border:1px solid rgba(241,211,110,.65);color:var(--gold-light);
+            box-shadow:0 16px 34px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.35)}
+        .mission-icon.green::after{border:1.5px dashed rgba(241,211,110,.55);opacity:.75}
+        .mission-icon.gold{background:var(--gold-gradient);color:var(--green-dark);
+            box-shadow:0 18px 36px rgba(212,175,55,.45),inset 0 1px 0 rgba(255,255,255,.6)}
+        .mission-icon.gold::after{border:1.5px dashed rgba(168,132,42,.55);opacity:.8}
+        .mission-tag{position:relative;z-index:1;align-self:flex-start;display:inline-flex;align-items:center;gap:9px;
+            font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+            padding:7px 18px;border-radius:999px;margin-bottom:18px}
+        .mission-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;
+            box-shadow:0 0 0 4px rgba(212,175,55,.22)}
+        .mission .mission-tag{background:rgba(255,255,255,.12);color:var(--gold-light);border:1px solid rgba(241,211,110,.55);
+            backdrop-filter:blur(4px)}
+        .vision .mission-tag{background:#fdf6e0;color:#a8842a;border:1px solid #ecd9a8}
+        .mission-card h3{position:relative;z-index:1;font-size:2rem;font-weight:800;line-height:1.4;margin-bottom:14px}
+        .mission-card h3::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:14px;
+            background:var(--gold-gradient);transition:width .5s cubic-bezier(.22,.9,.32,1)}
+        .mission-card:hover h3::after{width:104px}
         .mission-card.mission h3{color:#fff}
         .mission-card.vision h3{color:var(--green-dark)}
-        .mission-card p{position:relative;z-index:1;font-size:1.08rem;line-height:1.9}
-        .mission-card.mission p{color:#dcefe6}
-        .mission-card.vision p{color:var(--muted)}
+        .mission-card p{position:relative;z-index:1;font-size:1.1rem;line-height:1.95}
+        .mission-card.mission p{color:#e2f2ea}
+        .mission-card.vision p{color:#4c5a52}
         .mission-card p b{font-weight:800}
         .mission-card.mission p b{color:var(--gold-light)}
         .mission-card.vision p b{color:var(--green)}
-        .mission-points{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
-        .mission-points li{font-size:.92rem;font-weight:700;padding:8px 18px;border-radius:999px}
-        .mission .mission-points li{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);color:#fff}
-        .vision .mission-points li{background:#f4faf6;border:1px solid #d9eadf;color:var(--green)}
-        @media (max-width:640px){.mission-card{padding:36px 28px}}
+        .mission-points{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:11px;
+            margin-top:auto;padding-top:30px;list-style:none}
+        .mission-points li{display:inline-flex;align-items:center;gap:8px;font-size:.94rem;font-weight:700;
+            padding:9px 19px;border-radius:999px;transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+        .mission-points li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
+        .mission-points li:hover{transform:translateY(-3px)}
+        .mission .mission-points li{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.30);color:#fff;
+            backdrop-filter:blur(4px)}
+        .mission .mission-points li:hover{background:rgba(241,211,110,.20);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+        .vision .mission-points li{background:rgba(244,250,246,.9);border:1px solid #cfe4d6;color:var(--green)}
+        .vision .mission-points li:hover{background:#eef7f0;box-shadow:0 10px 22px rgba(4,47,36,.12)}
+        @media (max-width:640px){.mission-card{padding:40px 28px 36px}.mission-ghost{font-size:7rem;bottom:-22px}}
+        @media (prefers-reduced-motion:reduce){.mission-card,.mission-shine,.mission-icon,.mission-card h3::after{transition:none}}
 
         /* ---------- Founder ---------- */
         .founder{background:linear-gradient(180deg,#fff 0%,#f7fbf8 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -694,9 +752,12 @@
                 <span class="eyebrow">আমাদের অঙ্গীকার</span>
                 <h2>মিশন ও <span class="gold-dark">ভিশন</span></h2>
                 <p>প্রযুক্তির আলোয় গড়ি আগামীর পথ — এই বিশ্বাস থেকেই প্রতিটি কাজ, প্রতিটি সেবা।</p>
+                <div class="mission-ornament" aria-hidden="true"><span></span></div>
             </div>
             <div class="mission-grid">
                 <div class="mission-card mission reveal">
+                    <span class="mission-shine" aria-hidden="true"></span>
+                    <span class="mission-ghost" aria-hidden="true">মি</span>
                     <div class="mission-icon green" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
                     </div>
@@ -710,6 +771,8 @@
                     </ul>
                 </div>
                 <div class="mission-card vision reveal">
+                    <span class="mission-shine" aria-hidden="true"></span>
+                    <span class="mission-ghost" aria-hidden="true">ভি</span>
                     <div class="mission-icon gold" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3.2"/></svg>
                     </div>
