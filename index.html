@@ -260,18 +260,50 @@
         .btn-green:hover{transform:translateY(-2px)}
 
         /* ---------- Mission / Vision ---------- */
-        .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
-        .mission-card{background:var(--card);border-radius:28px;box-shadow:var(--shadow);padding:40px}
-        .mission-card.green-line{border-bottom:4px solid var(--green)}
-        .mission-card.gold-line{border-bottom:4px solid var(--gold)}
-        .mission-icon{
-            width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;
-            font-size:1.5rem;font-weight:800;margin-bottom:22px;box-shadow:0 10px 20px rgba(4,47,36,.18);
-        }
-        .mission-icon.green{background:var(--green-gradient);color:var(--gold)}
-        .mission-icon.gold{background:var(--gold-gradient);color:var(--green-dark)}
-        .mission-card h2{font-size:1.5rem;font-weight:800;color:var(--green);margin-bottom:14px}
-        .mission-card p{color:var(--muted);font-style:italic}
+        #mission{background:linear-gradient(180deg,#f4faf6 0%,#fff 100%)}
+        .mission-head{text-align:center;max-width:720px;margin:0 auto 46px}
+        .mission-head .eyebrow{justify-content:center}
+        .mission-head h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:800;color:var(--green-dark);line-height:1.4;margin:10px 0 12px}
+        .mission-head h2 .gold-dark{color:#a8842a}
+        .mission-head p{color:var(--muted);font-size:1.05rem}
+        .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+        .mission-card{position:relative;overflow:hidden;border-radius:32px;padding:46px 42px;
+            transition:transform .35s ease,box-shadow .35s ease}
+        .mission-card:hover{transform:translateY(-8px)}
+        .mission-card::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+            top:-130px;right:-90px;pointer-events:none}
+        .mission-card::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;
+            bottom:-90px;left:-60px;pointer-events:none}
+        .mission-card.mission{background:var(--green-gradient);color:#fff;box-shadow:0 30px 60px rgba(4,47,36,.28)}
+        .mission-card.mission::before{background:rgba(212,175,55,.20)}
+        .mission-card.mission::after{background:rgba(255,255,255,.07)}
+        .mission-card.vision{background:#fff;border:1px solid #efe3c2;box-shadow:var(--shadow)}
+        .mission-card.vision::before{background:rgba(212,175,55,.14)}
+        .mission-card.vision::after{background:rgba(6,78,59,.06)}
+        .mission-card.vision:hover{box-shadow:0 30px 60px rgba(4,47,36,.16)}
+        .mission-icon{position:relative;z-index:1;width:68px;height:68px;border-radius:20px;
+            display:flex;align-items:center;justify-content:center;margin-bottom:26px}
+        .mission-icon svg{width:34px;height:34px}
+        .mission-icon.green{background:rgba(212,175,55,.18);border:1px solid rgba(212,175,55,.55);color:var(--gold-light)}
+        .mission-icon.gold{background:var(--gold-gradient);color:var(--green-dark);box-shadow:0 14px 28px rgba(212,175,55,.4)}
+        .mission-tag{position:relative;z-index:1;display:inline-block;font-size:.82rem;font-weight:700;
+            letter-spacing:.14em;text-transform:uppercase;padding:5px 16px;border-radius:999px;margin-bottom:16px}
+        .mission .mission-tag{background:rgba(255,255,255,.12);color:var(--gold-light);border:1px solid rgba(241,211,110,.5)}
+        .vision .mission-tag{background:#fdf6e0;color:#a8842a;border:1px solid #efe3c2}
+        .mission-card h3{position:relative;z-index:1;font-size:1.85rem;font-weight:800;line-height:1.45;margin-bottom:16px}
+        .mission-card.mission h3{color:#fff}
+        .mission-card.vision h3{color:var(--green-dark)}
+        .mission-card p{position:relative;z-index:1;font-size:1.08rem;line-height:1.9}
+        .mission-card.mission p{color:#dcefe6}
+        .mission-card.vision p{color:var(--muted)}
+        .mission-card p b{font-weight:800}
+        .mission-card.mission p b{color:var(--gold-light)}
+        .mission-card.vision p b{color:var(--green)}
+        .mission-points{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+        .mission-points li{font-size:.92rem;font-weight:700;padding:8px 18px;border-radius:999px}
+        .mission .mission-points li{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);color:#fff}
+        .vision .mission-points li{background:#f4faf6;border:1px solid #d9eadf;color:var(--green)}
+        @media (max-width:640px){.mission-card{padding:36px 28px}}
 
         /* ---------- Founder ---------- */
         .founder{background:linear-gradient(180deg,#fff 0%,#f7fbf8 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -657,16 +689,39 @@
     </section>
 
     <section id="mission">
-        <div class="container mission-grid">
-            <div class="mission-card green-line reveal">
-                <div class="mission-icon green" aria-hidden="true">M</div>
-                <h2>আমাদের মিশন</h2>
-                <p>সাশ্রয়ী মূল্যে শিক্ষা প্রতিষ্ঠানগুলোকে আধুনিক প্রযুক্তির আওতায় আনা। আমরা স্বচ্ছতা ও আস্থায় বিশ্বাসী।</p>
+        <div class="container">
+            <div class="mission-head reveal">
+                <span class="eyebrow">আমাদের অঙ্গীকার</span>
+                <h2>মিশন ও <span class="gold-dark">ভিশন</span></h2>
+                <p>প্রযুক্তির আলোয় গড়ি আগামীর পথ — এই বিশ্বাস থেকেই প্রতিটি কাজ, প্রতিটি সেবা।</p>
             </div>
-            <div class="mission-card gold-line reveal">
-                <div class="mission-icon gold" aria-hidden="true">V</div>
-                <h2>আমাদের ভিশন</h2>
-                <p>প্রযুক্তি-নির্ভর জাতি গঠনে অগ্রণী ভূমিকা পালন করা এবং প্রতিটি ডিজিটাল সেবায় সর্বোচ্চ কোয়ালিটি নিশ্চিত করা।</p>
+            <div class="mission-grid">
+                <div class="mission-card mission reveal">
+                    <div class="mission-icon green" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>
+                    </div>
+                    <span class="mission-tag">Mission · মিশন</span>
+                    <h3>আমাদের মিশন</h3>
+                    <p><b>সাশ্রয়ী মূল্যে</b> শিক্ষা প্রতিষ্ঠানগুলোকে <b>আধুনিক প্রযুক্তির</b> আওতায় আনা — যাতে ছোট-বড় প্রতিটি প্রতিষ্ঠানই ডিজিটাল সেবার সুফল পায়। আমরা <b>স্বচ্ছতা ও আস্থায়</b> বিশ্বাসী।</p>
+                    <ul class="mission-points">
+                        <li>সাশ্রয়ী মূল্য</li>
+                        <li>স্বচ্ছতা</li>
+                        <li>আস্থা</li>
+                    </ul>
+                </div>
+                <div class="mission-card vision reveal">
+                    <div class="mission-icon gold" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+                    </div>
+                    <span class="mission-tag">Vision · ভিশন</span>
+                    <h3>আমাদের ভিশন</h3>
+                    <p><b>প্রযুক্তি-নির্ভর জাতি</b> গঠনে অগ্রণী ভূমিকা পালন করা এবং প্রতিটি ডিজিটাল সেবায় <b>সর্বোচ্চ কোয়ালিটি</b> নিশ্চিত করা — আজ, আগামীকাল, সবসময়।</p>
+                    <ul class="mission-points">
+                        <li>প্রযুক্তি-নির্ভর জাতি</li>
+                        <li>সর্বোচ্চ কোয়ালিটি</li>
+                        <li>অগ্রণী ভূমিকা</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
