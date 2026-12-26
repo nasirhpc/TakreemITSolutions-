@@ -2,6 +2,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/demo",
+      "destination": "https://ems.takreemits.com/demo/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [
         {
